@@ -1,0 +1,150 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digitalbank</title>
+</head>
+<script>
+function toggleMenu() {
+document.getElementById("navLinks").classList.toggle("active");
+var icon = document.querySelector(".menu-icon");
+if (document.getElementById("navLinks").classList.contains("active")) {
+icon.innerHTML = "✕";
+} else {
+icon.innerHTML = "☰";
+}
+}
+</script>
+
+<body>
+<nav>
+<div id="nav-bar">
+<div class="logo">
+<img src="images/logo-dark.svg" alt="logo" width="200px">
+</div>
+<div class="menu-icon" onclick="toggleMenu()">☰</div>
+<div class="mid" id="navLinks">
+    <div class="list">
+<ul>
+<li class="nav-item"><a href="#Home">Home</a></li>
+<li class="nav-item"><a href="#About">About</a></li>
+<li class="nav-item"><a href="#Contact">Contact</a></li>
+<li class="nav-item"><a href="#Blog">Blog</a></li>
+<li class="nav-item"><a href="#Careers">Careers</a></li>
+</ul></div>
+</div>
+<div class="btn" id="appear"> 
+<button >Request invite</button>
+</div>
+</div>
+</nav>
+<section id="Home">
+<div class="main-sec">
+<div class="head">
+<h1>Next generation digtal banking</h1>
+<p>Take tour financial life online your digitalbank account will bw one -stop-shop for spinding,savin,budgiting,investing,and much more. </p>
+<div class="button">
+<button  class="btn">
+Request invite
+</button></div></div>
+<div class="photo-stack">
+<img src="images/image-mockups.png" alt="Photo2"  class="phone" ></div></div>
+
+</section>
+
+<!--  -->
+<section id="About">
+<div class="container1">
+<h1>Why choose Digitalbank?</h1>
+<p  id="update">We leverage Open Banking to turn your bank account into your financial hub. Control your finances like never before.</p></div> 
+<div class="container2">
+<div class="card">
+<img src="images/icon-budgeting.svg" alt="Budgeting">
+<h3>Simple Budgeting</h3>
+<p>See your exactly where your money goes every month.Receive notifications when you are close to hitting your limits</p>
+</div>
+<div class="card">
+<img src="images/icon-onboarding.svg" alt="Onboarding">
+<h3>Fast Onboarding</h3>
+<p>We don't do branches, Open your account in minutes online and start taking control of your finances right away.</p>
+</div>
+<div class="card">
+<img src="images/icon-online.svg" alt="Security">
+<h3>Online Banking</h3>
+<p>Our modern web and mobile applications allow you to track  of your finances where ever you are in the  world.</p>
+</div>
+<div class="card">
+<img src="images/icon-api.svg" alt="API">
+<h3>Open API</h3>
+<p>Manage your savings, investments, pension, and much more from one account. Tracking your money has never been easier.
+</p>
+</div>
+</div> 
+</section>
+<section id="Blog">
+<h2>Latest Article</h2>
+<div class="grid-container">
+<div class="grid-item">
+<img src="images/image-currency.jpg" alt="">
+<div class="body">
+<p>by Hannah</p>
+<h4>Receive money in any currency with no fess</h4>
+<p>The world is getting smaller and we are becoming more mobile . so why we should  you be forced to only receive money ....</p></div>
+</div>
+<div class="grid-item">
+<img src="images/image-plane.jpg" alt="">
+<div class="body">
+<p>By Hannah</p>
+<h4>Trwat yourself without Worrying about money.</h4>
+<p>Our simple budgeting feature allows you to separate out your spending and set realistic limits every month .that means you. </p>
+</div>
+</div>
+
+<div class="grid-item">
+<img src="images/image-confetti.jpg" alt="">
+<div class="body">
+<p>by Hannah</p>
+<h4>Take your Digitalbank card where ever you go </h4>
+<p>we want you to enjoy your travels .that's why we don't charge any fees on purchases while you'r abroad .we'll even.....</p></div>
+</div>
+<div class="grid-item">
+<img src="images/image-restaurant.jpg" alt="">
+<div class="body">
+<p>by Hannah</p>
+<h4>Receive money in any currency with no fess</h4>
+<p>After a lot of hard work by the whole team,we are excited to launch our closed beta.it's easy to request an invite through...</p></div></div>
+</div></section>
+<footer >
+<div id="Contact">
+<div class="footer-content par1">
+<img src=" images/logo-light.svg" alt="">
+<div class="icons"><a href="https://www.instagram.com/ehana0128/">
+<img class="icon" src="images/icon-facebook.svg" alt=""></a>
+<a href="https://www.instagram.com/ehana0128/"><img class="icon" src="images/icon-youtube.svg" alt=""></a>
+<a href="https://www.instagram.com/ehana0128/"><img class="icon" src="images/icon-pinterest.svg" alt=""> </a>
+<a href="https://www.instagram.com/ehana0128/"><img class="icon" src="images/icon-twitter.svg" alt=""></a>
+<a href="https://www.instagram.com/ehana0128/"><img class="icon" src="images/icon-instagram.svg" alt=""></a>
+</div>
+</div>
+<div class="footer-content par2">
+<ul> 
+<li class="nav-item">Home</li>
+<li class="nav-item">About</li>
+<li class="nav-item">Contact</li>
+</ul>
+</div>
+<div class="footer-content par3">
+<ul> 
+<li class="nav-item">Privacy Policy</li>
+<li class="nav-item">Support</li>
+<li class="nav-item">Careers</li>
+</ul>
+</div></div>
+<div class="footer-content par4"><button>Request invite</button>
+<p>© Digitalbank. All rights reserved.</p></div>
+</footer> 
+
+</body>
+</html>
